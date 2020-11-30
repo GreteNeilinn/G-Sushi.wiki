@@ -23,7 +23,7 @@ Et te lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'
     <li><a href="messengeri link"><img src='pildi asukoht kaustas ja nimi' /></a></li>
 </ul>
 ```
-css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada midagi ekstra.
+css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada midagi ekstra, nt võimalik lisada ikoonile värvi ja kuju ning kui väga osav olla ka selle ise teha.
 `.css:`
 ```
 .social-icons {

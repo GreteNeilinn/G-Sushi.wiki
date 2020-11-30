@@ -33,3 +33,26 @@ Pealkiri on ka animeeritud sisu värviliseks muutma, peale outline-i animatsioon
 
 ## Lendlevad sushid
  
+Esilehe taustaks on erinevad sushid, mis lendlevad ekraani alt ülesse. Nende algus- ja lõpp-punktid on ekraanist väljas pool, et see ilusam välja näeks. Selleks kasutasin `overflow: hidden;`. Nagu ka pealkirja tähtede jaoks kasutasin ma sushi svg-de jaoks `:nth-child(){}` meetodit, et anda erinevatele sushidele erinevad asukohad, pikkused, kiirused ja algusajad. Animatsiooni alguses on kõik sushid püstiolekus ja läbipaistmatud ning enne lõppu peavad nad ära tegema 2 ringi ümber enda. Lisaks peavad nad lõpus olema läbipaistvad. Näide ühest sushist:
+```css
+/* Sushi 4 */
+.liikuv svg:nth-child(4){
+	left: 40%;
+	height: 60px;
+	animation-delay: 0s;
+	animation-duration: 18s;
+}
+@keyframes lendlev{
+	/* alguses */
+	0%{
+		transform: translateY(0)rotate(0deg);
+		opacity: 1;
+	}
+	/* lõpus */
+	100%{
+		transform: translateY(-1000px)rotate(720deg); /* Sushi teeb kaks ringi ümber enda 
+		ja liigub üles ekraanist välja */
+		opacity: 0;
+	}
+} 
+``` 

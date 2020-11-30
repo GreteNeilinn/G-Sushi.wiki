@@ -15,7 +15,7 @@ Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab l
 ```
 ### Aktiivsed ikoonid
 Et te lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'i ja facebook'i ikoonid. Need ikoonid võib ise teha, aga ka internetis alla laadida, aga tuleb jälgida, milliseid võib kasutada. Mul olid need ikoonid juba varasemalt olemas, seega kasutasin neid.
-.html: 
+`.html:` 
 ```
 <ul class="social-icons">
     <li><a href="instagrami link"><img src='pildi asukoht kaustas ja pildi nimi' /></a></li>
@@ -24,7 +24,7 @@ Et te lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'
 </ul>
 ```
 css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada midagi ekstra.
-.css:
+`.css:`
 ```
 .social-icons {
     text-align: center;

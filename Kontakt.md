@@ -42,5 +42,5 @@ css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada 
     width:50px;
     height:50px;
     margin-right: 20px;
-  }
+}
 ```

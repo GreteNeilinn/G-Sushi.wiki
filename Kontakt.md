@@ -18,7 +18,7 @@ Et teha lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenge
 `.html:` 
 ```
 <ul class="social-icons">
-    <li><a href="link 1"><img src='pildi asukoht kaustas ja pildi nimi' /></a></li>
+    <li><a href="link 1"><img src='pildi asukoht kaustas ja nimi' /></a></li>
     <li><a href="link 2"><img src='pildi asukoht kaustas ja nimi' /></a></li>
     <li><a href="link 3"><img src='pildi asukoht kaustas ja nimi' /></a></li>
 </ul>

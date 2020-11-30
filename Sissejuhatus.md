@@ -6,7 +6,7 @@ G-Sushi asutaja, Grete Püvi,  alustas sushide meisterdamist 2019.a märtsis oma
 
 Kuna G-sushil puudub oma veebileht, mõtlesime, et võiks proovida neile seda teha.
 
-##Töökäik:
+## Töökäik:
 
 Kõigepealt otsustasime veebilehe teema ära. Peale seda küsis Maike G-Sushi omanikult pilte sushidest ja fondi nime ning saimegi alustada programmeerimisega. 
 Tööjaotus oli järgmine:

@@ -46,4 +46,4 @@ css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada 
     margin-right: 20px;
 }
 ```
-Põhi on võetud lehelt https://www.templatemonster.com/blog/how-to-add-social-media-icons-website/
+Põhi on võetud leheküljelt https://www.templatemonster.com/blog/how-to-add-social-media-icons-website/

@@ -56,3 +56,7 @@ Esilehe taustaks on erinevad sushid, mis lendlevad ekraani alt ülesse. Nende al
 	}
 } 
 ``` 
+
+## Menüüriba
+
+Hiire liigutamine ülemise menüürea elemendi peale, käivitab antud elemendi paisumise. Seda efekti on tekitatud transition meetodil.

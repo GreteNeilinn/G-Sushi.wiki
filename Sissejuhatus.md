@@ -8,7 +8,7 @@ Kuna G-sushil puudub oma veebileht, mõtlesime, et võiks proovida neile seda te
 
 ## Töökäik:
 
-Kõigepealt otsustasime veebilehe teema ära. Peale seda küsis Maike G-Sushi omanikult pilte sushidest ja fondi nime ning saimegi alustada programmeerimisega. 
+Kõigepealt otsustasime veebilehe teema ära. Peale seda küsis Maike G-Sushi omanikult pilte sushidest ja rääkis idee läbi ning saimegi alustada programmeerimisega. 
 Tööjaotus oli järgmine:
 * Esileht - Grete
 * Menüü ja Galerii - Maike

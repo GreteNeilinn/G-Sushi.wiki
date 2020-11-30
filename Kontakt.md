@@ -2,6 +2,7 @@
 Failid, mis on seotud selle osaga:
 * kontakt.html
 * stiilkont.css
+* lisaks piltide kaustad
 ### Asukoht ja Google Maps
 Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab lisada kasutades `iframe`. Samuti saab kaardi suurust ja kuju muuta kasutades `style='#'`. (`class='#'` tuleb defineerida .css-s)
 ```

@@ -3,13 +3,13 @@ Failid, mis on seotud selle osaga:
 * kontakt.html
 * stiilkont.css
 ### Asukoht ja Google Maps
-Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab lisada kasutades `iframe`.
+Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab lisada kasutades `iframe`. Samuti saab kaardi suurust ja kuju muuta kasutades `style='#'`.
 ```
 <div class="#">
     <h2>ASUKOHT</h2>
         <div class="#">
 	    <p>"Soovitud asukoht"</p>
-	    <p><iframe src="lisa siia link kaardist" width="600" height="450" frameborder="0" style="border:0;"allowfullscreen="" aria-hidden="false" tabindex="0"></iframe></p>
+	    <p><iframe src="lisa siia link kaardist"></iframe></p>
 	</div>
 </div>
 ```

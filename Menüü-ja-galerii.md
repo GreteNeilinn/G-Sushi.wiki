@@ -4,6 +4,7 @@ Failid, mis on seotud galerii ja menüüga, on järgmised:
 * galerii.html
 * stiilgalerii.css
 * stiilmenüü.css 
+* galerii.js
 * lisaks piltide kaustad
 
 Menüü ja galerii koosnevad peamiselt `.html`'ist ja `.css`'ist. Kõik kasutatud pildid ja logod on saadud nende autorilt otse ja luba kasutamiseks on olemas.

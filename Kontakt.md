@@ -27,7 +27,7 @@ css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada 
 `.css:`
 ```
 .social-icons {
-    text-align: center;
+    text-align: 'teksti asukoht (keskel, paremal, vasakul)';
     }  
   .social-icons li {
     display:inline-block;
@@ -39,8 +39,8 @@ css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada 
     border-bottom: none;
     }
   .social-icons li img {
-    width:50px;
-    height:50px;
+    width: 'pane siia ise mõõdud';
+    height: 'pane siia ise mõõdud;
     margin-right: 20px;
 }
 ```

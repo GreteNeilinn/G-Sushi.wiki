@@ -14,7 +14,7 @@ Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab l
 </div>
 ```
 ### Aktiivsed ikoonid
-Et te lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'i ja facebook'i ikoonid. Need ikoonid võib ise teha, aga ka internetis alla laadida, aga tuleb jälgida, milliseid võib kasutada. Mul olid need ikoonid juba varasemalt olemas, seega kasutasin neid. Aktiivse lehekülje lingi saad lisada kasutades `href='#'` ning ikooni või pildi saad lisada `<img>` ja `src'#'`, viimasesse pead panema kust pildi võtad (nt asukoht kaustas ja pildi nimi).
+Et teha lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'i ja facebook'i ikoonid. Need ikoonid võib ise teha, aga ka internetis alla laadida, aga tuleb jälgida, milliseid võib kasutada. Mul olid need ikoonid juba varasemalt olemas, seega kasutasin neid. Aktiivse lehekülje lingi saad lisada kasutades `href='#'` ning ikooni või pildi saad lisada `<img>` ja `src'#'`, viimasesse pead panema kust pildi võtad (nt asukoht kaustas ja pildi nimi).
 `.html:` 
 ```
 <ul class="social-icons">

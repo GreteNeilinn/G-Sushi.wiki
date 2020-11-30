@@ -13,7 +13,7 @@ Javascript ei ole otseselt veebilehe koodi implementeeritud, aga ma kasutasin se
 ## Pealkirja animatsioon
 
 Pealkirja animatsioon töötab stroke-dasharray ja stroke-dashoffset'i alusel. Stroke-dasharray jaoks vajalikud mõõtmed sain eelnevalt mainitud javascriptiga, mille ma käivitasin chrome-i console-is. Nimelt dasharray pikkuseks on terve tähe outline-i pikkus ning stroke-offset saab sama väärtuse, mis dasharray, liigutades vahe dashide vahe paremale niipalju, et tähe outline-i pole näha. Animatsiooniga, me muudame stroke-dashoffset talle antud väärtusest 0-ni, muutes tähe outline nähtavaks. Näide tähest G:
-`
+```
 #pealkiri path:nth-child(1){
 	stroke-dasharray: 544px; /* Tähe outline-i pikkus ilma vahedeta */
 	/* stroke-dasharray teeb - - - */
@@ -26,7 +26,7 @@ Pealkirja animatsioon töötab stroke-dasharray ja stroke-dashoffset'i alusel. S
         stroke-dashoffset: 0; /* dashoffset liigub üha paremale, muutes outline-i nähtavaks */
     }
 }
-` 
+``` 
 
 Pealkiri on ka animeeritud sisu värviliseks muutma, peale outline-i animatsiooni. Selleks on kasutatud from{} ja to{}, kus alguses on sisu läbipaistev ja pärast heleroosa.
 

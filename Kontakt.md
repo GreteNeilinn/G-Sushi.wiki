@@ -24,6 +24,7 @@ Et teha lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenge
 </ul>
 ```
 Ikoone saad ka vastavalt soovile paigutada, nt üksteise kohale (nagu näide) või kõrvuti.
+
 css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada midagi ekstra, nt võimalik lisada ikoonile värvi ja kuju ning kui väga osav olla ka selle ise teha.
 `.css:`
 ```

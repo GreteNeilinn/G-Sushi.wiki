@@ -4,6 +4,7 @@ Failid, mis seotud esilehega on järgmised:
 * esilehtSVG.html
 * stiilSVG.css
 * pealkiriSVG.js
+
 Esileht koosneb peamiselt SVG-dest, mis on vektoritest koosnevad pildid. Kasutasin SVG-sid, kuna tavaliste piltide puhul nende suurendamine või kahandamine vähendab nende kvaliteeti, mis SVG-de puhul ei kehti. Kasutatud SVG-d pärinevad leheküljelt https://freesvg.org/ , kus on lubatud neid pilte tasuta kasutada.
 
 ## Javascript

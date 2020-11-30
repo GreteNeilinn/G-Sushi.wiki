@@ -3,7 +3,7 @@ Failid, mis on seotud selle osaga:
 * kontakt.html
 * stiilkont.css
 ### Asukoht ja Google Maps
-Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab lisada kasutades `iframe`. Samuti saab kaardi suurust ja kuju muuta kasutades `style='#'`.
+Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab lisada kasutades `iframe`. Samuti saab kaardi suurust ja kuju muuta kasutades `style='#'`. (`class='#'` tuleb defineerida .css-s)
 ```
 <div class="#">
     <h2>ASUKOHT</h2>
@@ -14,7 +14,7 @@ Kontakti osas olen lisanud aktiivse ja liikuva Google Mapsi pildi. Sellel saab l
 </div>
 ```
 ### Aktiivsed ikoonid
-Et te lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'i ja facebook'i ikoonid. Need ikoonid võib ise teha, aga ka internetis alla laadida, aga tuleb jälgida, milliseid võib kasutada. Mul olid need ikoonid juba varasemalt olemas, seega kasutasin neid.
+Et te lehekülg veidi atraktiivsemaks, lisasin aktiivsed Instagram'i, Messenger'i ja facebook'i ikoonid. Need ikoonid võib ise teha, aga ka internetis alla laadida, aga tuleb jälgida, milliseid võib kasutada. Mul olid need ikoonid juba varasemalt olemas, seega kasutasin neid. Aktiivse lehekülje lingi saad lisada kasutades `href='#'` ning ikooni või pildi saad lisada `<img>` ja `src'#'`, viimasesse pead panema kust pildi võtad (nt asukoht kaustas ja pildi nimi).
 `.html:` 
 ```
 <ul class="social-icons">

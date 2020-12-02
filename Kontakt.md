@@ -48,3 +48,6 @@ css-ga saab muuta ikoonide suurust ja asukoht lehel, kuid saab ka soovil lisada 
 }
 ```
 Põhi on võetud leheküljelt https://www.templatemonster.com/blog/how-to-add-social-media-icons-website/
+
+### Menüüriba
+Menüüribal on logo ja teiste avalehtede linkidega nupud. Hiire liigutamine ülemise menüürea elemendi peale, käivitab antud elemendi paisumise.
